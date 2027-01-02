@@ -1,5 +1,10 @@
 # Routine Maintenance & Health Check Log
 
+## 2027-01-02 — Daily Automated Health Check: OK
+- **Metadata / Target:** v2.1.0 | QGIS 3.22-4.99 | supportsQt6=True
+- **Checks:** Python syntax compileall (5 files) PASS | Qt5/Qt6 `qgis.PyQt` compliance PASS
+- **Status:** Routine automated check passed with no issues. Active maintenance continues.
+
 ## 2027-01-01 — Daily Automated Health Check: OK
 - **Metadata / Target:** v2.1.0 | QGIS 3.22-4.99 | supportsQt6=True
 - **Checks:** Python syntax compileall (5 files) PASS | Qt5/Qt6 `qgis.PyQt` compliance PASS
@@ -144,10 +149,4 @@
 - **Metadata / Target:** v2.1.0 | QGIS 3.22-4.99 | supportsQt6=True
 - **Checks:** Python syntax compileall (5 files) PASS | Qt5/Qt6 `qgis.PyQt` compliance PASS
 - **Status:** Routine automated check passed with no issues. Active maintenance continues.
-
-## 2026-12-03 — Routine Check: OK
-- **Repository / Component:** mpyy_donati_analiz (v2.1.0)
-- **Environment:** QGIS `3.44.14-Solothurn` LTR | Qt `5.15.13` | Python `3.12.14` | CRS `EPSG:5253`
-- **Verification Results:** qt5_qt6_qgis34_scanner.py PASS; e2e_qgis_runner.py mpyy_donati_analiz PASSED.
-- **Status:** No issues detected during routine maintenance check. Daily automated GitHub Actions health check enabled.
 
